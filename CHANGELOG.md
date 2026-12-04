@@ -1,3 +1,10 @@
+## Prototype 9
+
+- Updated copyright string
+- Fixed license stubs
+- Fixed [README.md](README.md)
+- Updated dependencies
+
 ## Prototype 8
 
 - Added localisation for the following languages
