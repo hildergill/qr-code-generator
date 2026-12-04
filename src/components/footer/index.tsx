@@ -24,7 +24,7 @@ const Footer: React.FC = () => {
 
 	return (
 		<footer className={Styles.footer}>
-			<p>Copyright &copy; 2024 hilde801</p>
+			<p>Copyright &copy; 2024-2026 hilde801</p>
 
 			<a href="https://github.com/hilde801/qr-code-generator">
 				<p>{t("githubRepoText")}</p>
