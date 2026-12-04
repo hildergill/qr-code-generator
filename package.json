@@ -1,10 +1,13 @@
 {
 	"name": "qr-code-generator",
 	"displayName": "QR Code Generator",
-	"version": "prototype-6",
+	"version": "prototype-9",
 	"description": "A simple web application to generate QR codes.",
 	"type": "module",
-	"author": "Hilde801",
+	"author": {
+		"name": "Hilder Gill",
+		"url": "https://github.com/hildergill"
+	},
 	"license": "Apache-2.0",
 	"scripts": {
 		"dev": "npx vite",
@@ -14,12 +17,12 @@
 		"format": "npx prettier --write ."
 	},
 	"dependencies": {
-		"i18next": "^24.2.2",
+		"i18next": "^27.2.10",
 		"i18next-browser-languagedetector": "^8.0.0",
 		"qrcode": "^1.5.3",
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0",
-		"react-i18next": "^15.0.1"
+		"react-i18next": "^18.0.3"
 	},
 	"devDependencies": {
 		"@types/qrcode": "^1.5.5",
@@ -27,12 +30,12 @@
 		"@types/react-dom": "^19.0.4",
 		"@typescript-eslint/eslint-plugin": "^8.0.0",
 		"@typescript-eslint/parser": "^8.0.0",
-		"@vitejs/plugin-react": "^4.3.1",
-		"eslint": "^9.9.1",
-		"eslint-plugin-react-hooks": "^5.0.0",
-		"eslint-plugin-react-refresh": "^0.4.9",
+		"@vitejs/plugin-react": "^6.3.1",
+		"eslint": "^10.16.0",
+		"eslint-plugin-react-hooks": "^7.1.1",
+		"eslint-plugin-react-refresh": "^0.5.8",
 		"prettier": "^3.3.3",
-		"typescript": "^5.2.2",
-		"vite": "^6.2.0"
+		"typescript": "^7.0.2",
+		"vite": "^8.4.1"
 	}
 }
