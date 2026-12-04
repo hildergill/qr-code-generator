@@ -1,10 +1,13 @@
 {
 	"name": "qr-code-generator",
 	"displayName": "QR Code Generator",
-	"version": "prototype-6",
+	"version": "prototype-9",
 	"description": "A simple web application to generate QR codes.",
 	"type": "module",
-	"author": "Hilde801",
+	"author": {
+		"name": "Hilder Gill",
+		"url": "https://github.com/hildergill"
+	},
 	"license": "Apache-2.0",
 	"scripts": {
 		"dev": "npx vite",
